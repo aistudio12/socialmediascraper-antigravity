@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "socialmediascraper",
+  "displayName": "SocialMediaScraper",
+  "version": "1.0.0",
+  "description": "Plan public social-media research with documented operations, exact inputs and offline previews. Live data requires explicit approval and prepaid credits.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Find supported YouTube research operations and explain their required inputs without fetching live data",
+    "Preview a public-post research request and show its estimated cost without executing it",
+    "Help me design a bounded public-comment research sample and an evidence-backed feedback brief"
+  ],
+  "author": {"name": "SocialMediaScraper", "url": "https://socialmediascraper.org/"},
+  "homepage": "https://socialmediascraper.org/",
+  "repository": "https://github.com/aistudio12/socialmediascraper-antigravity",
+  "license": "MIT",
+  "keywords": ["social-media", "research", "api", "request-planning", "public-comments"]
+}
