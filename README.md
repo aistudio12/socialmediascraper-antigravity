@@ -76,8 +76,13 @@ The pinned adapter has been installed from its public Git source and checked
 through a real MCP SDK stdio client: four tools discovered, three offline calls
 completed, and paid execution refused under the distributed defaults. These
 checks do not assert a paid provider-data test or an Antigravity application
-chat end-to-end test. Plugin validation and local installation are separate
-checks and are recorded when performed.
+chat end-to-end test.
+
+Antigravity CLI **1.5.20** strict validation returned zero errors and zero
+warnings, discovering one MCP server and one Skill. A real local installation
+and `agy plugin list --json` confirmed both components and version 1.0.0.
+The temporary test installation was then uninstalled and the previous plugin
+list restored. The test process had uv/uvx on its PATH, as required above.
 
 ## Documentation and support
 
